@@ -151,13 +151,25 @@ This project aims to create a robust algorithmic trading system that can identif
     ```bash
     cd '3- catBoost\examples producing'
     python catboost_gap_analysis.py
-    cd ..
+    cd 'catBoost Data'
+    python gap_per_stock.py
+    xcopy "backtest_stocks.xlsx" "../../../4- optimization" /Y
+    cd ../..
     python catboost_year_training.py
     cd ..
     ```
 
 4. **Run Part 4 - Backtest and Optimization**
-    Enter 'input.xlsx' and define the parameters values.
+in our project - the in-sample period was 2012-2019 and the out-sample period was 2020-2023.
+
+- IN-SAMPLE:
+
+- First Optimization:
+    1. Enter the symbols you want to optimize inside 'backtest_stocks.xlsx'
+    The Default we chose to use is the top 100 stocks which has max gaps from 2012 to 2019.
+    (the 'backtest_stocks.xlsx' file already contains those stocks symbols).
+    
+    2. Enter 'input.xlsx' and define the parameters values.
     The Default should be 
 
 parameter | start | end | step
@@ -165,38 +177,36 @@ parameter | start | end | step
 z_score_window | 14 | 14 | 1
 z_score_treshold | 0 | 0 | 1
 atr_window | 14 | 14 | 1
-gap&go_sl_tp_ratio | 1.4 | 1.4 | 1
-close_gap_sl_tp_ratio | 2.4 | 2.4 | 1
+gap&go_sl_tp_ratio | 1.0 | 1.0 | 1.0
+close_gap_sl_tp_ratio | 1.0 | 1.0 | 1.0
 
+    3. Enter 'main.py' and make sure that 'IN_SAMPLE' variable in line 15 is **True**.
+    4. Run:    
+```bash
+    cd "4- optimization"
+    python main.py
+    ```
+    5. After Run has finished -> open 'scores_per_stock_1.xlsx' file in 'optimization results' folder.
 
+    From the table choose the stocks symbols that you want to continue the optimization with.
 
-</body>
+- Regular Optimization:
+    Each Run of 'main.py' creates the files inside 'optimization results' folder -
+    * 'logs.txt' - logs of last runs.
+    * 'scores_df.xlsx' - table of all combinations results sorted by 'total return' column from high to low. 
+      from this table you can choose the combination id and parameters that fits you the most.
+    * 'portfolio_value_{opt_id_num}.xlsx' - excel to verify that the sum of the whole portfolio is valid.
+    * 'scores_per_stock_{opt_id_num}.xlsx' - excel to examine the results of a parameter combination id on each stock individually. (if one stock was much better than the others - consider run the same parameters without this stock).
 
-</html>
+    from the tables - decide how to specify the parameters values.
 
+- Out-SAMPLE:
+After the In-Sample Optimization resulting a set of parameters that suits you its time to check the results on a different period of time.
+Pay attention that in Out-Sample Opt there is *no parameter tuning* - this will lead to *over-fitting*.
 
-## Dependencies
-
-- Python 3.8+
-- pandas
-- CatBoost
-- NumPy
-- scikit-learn
-- matplotlib
-- seaborn
-
-*Refer to `requirements.txt` for the complete list of dependencies.*
-
-## Contributing
-
-Contributions are welcome! Please fork the repository and create a pull request with your enhancements.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/YourFeature`)
-3. Commit your Changes (`git commit -m 'Add some feature'`)
-4. Push to the Branch (`git push origin feature/YourFeature`)
-5. Open a Pull Request
-
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
+    1. Enter 'main.py' and make sure that 'IN_SAMPLE' variable in line 15 is **False**.
+    2. Run:    
+```bash
+    python main.py
+    ```
+    3. check results.
