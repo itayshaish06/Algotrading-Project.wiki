@@ -19,14 +19,15 @@ A Python-based algorithmic trading project leveraging **pandas** for data manipu
 - [License](#license)
 
 ## General Definition
-Traiding gap percentage - the change in price between previos day 'close' price and today's 'open' price.
+Trading gap percentage - the change in price between previous day 'close' price and today's 'open' price.
 
-## Prohect Definition
-Traiding gap percentage - 
-1. Todays 'open' price is higher than last day 'high' price -> gap percentage =
-   
-$\sqrt{3x-1}+(1+x)^2$
-2. 
+## Project Definition
+Trading gap percentage - 
+1. Today's 'open' price is higher than last day 'high' price -> gap percentage = 
+$\frac{open_i - high_{i-1}}{high_{i-1}}$
+
+
+
 
 
 
