@@ -128,7 +128,7 @@ Close Gap Strategy is in place if the model signals to enter 'Long' position.
 - run the next commands:
     ```bash
     python -m pip install --upgrade pip
-    pip install pandas numpy catboost scikit-learn twilio matplotlib optuna joblib plotly psutil
+    pip install pandas numpy catboost scikit-learn matplotlib optuna joblib plotly psutil
   ```
 
 ### 2. **Clone the Repository**
