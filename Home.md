@@ -19,6 +19,8 @@ A Python-based algorithmic trading project leveraging **pandas** for data manipu
   - [3. CatBoost Preparation and Training](#3-run-part-3---catboost)
   - [4. Backtest and Optimization](#4-run-part-4---backtest-and-optimization)
 
+## Overview
+
 ## General Definition
 Trading gap percentage - the change in price between previous day 'close' price and today's 'open' price.
 
@@ -28,8 +30,6 @@ Trading gap percentage -
    $\frac{open_i - high_{i-1}}{high_{i-1}}$
 2. Gap Down - today's 'open' price is **lower** than last day **'low'** price -> gap percentage =
    $\frac{low_{i-1} - open_i}{low_{i-1}}$
-
-## Overview
 
 This project aims to create a robust algorithmic trading system that can identify day trading gaps that are bigger than 2% and predict if the next direction of the price will be 'Long' or 'Short'.
 
