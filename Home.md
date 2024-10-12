@@ -62,10 +62,6 @@ This project aims to create a robust algorithmic trading system that can identif
 | 20-30%   |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
 | 30-100%  |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
 
-
-	- Identify correlations and causations between different indicators.
-	- Evaluate the strength and reliability of trading signals.
-
 ### 3. CatBoost Preparation and Training
 
 #### 3.1 Example Manufacturing
