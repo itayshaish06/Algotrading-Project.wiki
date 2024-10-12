@@ -96,10 +96,6 @@ This project aims to create a robust algorithmic trading system that can identif
 |                 |              |                   |                   |                |              |               |
 
 
-    - Identify and mitigate potential risks.
-    - Optimize strategy parameters to enhance returns and reduce losses.
-
-
 ## Installation
 
 1. **Clone the Repository**
