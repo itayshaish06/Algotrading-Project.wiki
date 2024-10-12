@@ -31,7 +31,24 @@ Trading gap percentage -
 2. Gap Down - today's 'open' price is **lower** than last day **'low'** price -> gap percentage =
    $\frac{low_{i-1} - open_i}{low_{i-1}}$
 
+### Project Goal
 This project aims to create a robust algorithmic trading system that can identify day trading gaps that are bigger than 2% and predict if the next direction of the price will be 'Long' or 'Short'.
+
+Gap Up:
+Gap&Go Strategy is in place if the model signals to enter 'Long' position.
+![image](https://github.com/user-attachments/assets/6f300fd6-2c9f-406f-9978-b153de9983d9)
+
+Close Gap Strategy is in place if the model signals to enter 'Short' position.
+![image](https://github.com/user-attachments/assets/ca139355-f816-4c94-8e72-67a3836dec64)
+
+Gap Down:
+Gap&Go Strategy is in place if the model signals to enter 'Short' position.
+![image](https://github.com/user-attachments/assets/e4fe09aa-c7af-4af9-970b-af358ef35b5a)
+
+Close Gap Strategy is in place if the model signals to enter 'Long' position.
+![image](https://github.com/user-attachments/assets/c4382cd5-a37f-4745-b431-deb8d5c5aec7)
+
+
 
 ## Project Structure
 
