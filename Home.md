@@ -177,6 +177,7 @@ atr_window | 14 | 14 | 1
 gap&go_sl_tp_ratio | 1.0 | 1.0 | 1.0
 close_gap_sl_tp_ratio | 1.0 | 1.0 | 1.0
 
+
     3. Enter 'main.py' and make sure that 'IN_SAMPLE' variable in line 15 is **True**.
     4. Run:    
     ```bash
@@ -206,4 +207,5 @@ Pay attention that in Out-Sample Opt there is *no parameter tuning* - this will 
 ```bash
     python main.py
     ```
+
     3. check results.
