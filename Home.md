@@ -37,6 +37,7 @@ This project aims to create a robust algorithmic trading system that can identif
 ### 1. Data Fix and Sanity Check
 
 - **Objective:** Clean and preprocess the raw trading data to ensure quality and consistency.
+- **Project's data source** - s&p stocks from wrds crsp - 1day interval 'ohlcv' data.
 - **Tasks:**
 	- Handle missing or null values.
 	- Correct data types and formats.
@@ -48,7 +49,20 @@ This project aims to create a robust algorithmic trading system that can identif
 - **Objective:** Analyze the trading patterns to assess their potential profitability.
 - **Tasks:**
 	- Perform exploratory data analysis (EDA) to understand data distributions.
-	- Calculate statistical metrics (e.g., mean, median, standard deviation).
+	- Calculate parameters:
+
+| trade_pct | total gaps | gaps not closed | gaps closed ratio | gaps not closed ratio | Avg days till gap close | Avg drawdown of closed gaps | dd < 2% | 2% <= dd < 5% | 5% <= dd < 7% | 7% <= dd < 10% | 10% <= dd < 15% | 15% <= dd < 20% | 20% <= dd < 30% | dd >= 30% | Max drawdown | -- Avg drawdown - gaps not closed -- | Max drawdown - gaps not closed |
+|-----------|------|----------------|--------------------|------------------------|--------------------------|------------------------------|---------|----------------|----------------|------------------|------------------|------------------|------------------|-----------|---------------|------------------------------------|------------------------------|
+| 0-2%     |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 2-5%     |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 5-7%     |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 7-10%    |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 10-15%   |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 15-20%   |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 20-30%   |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+| 30-100%  |      |                |                    |                        |                          |                              |         |                |                |                  |                  |                  |                  |           |               |                                    |                              |
+
+
 	- Identify correlations and causations between different indicators.
 	- Evaluate the strength and reliability of trading signals.
 
