@@ -70,22 +70,23 @@ This project aims to create a robust algorithmic trading system that can identif
 - **Tasks:**
 	- Feature engineering to create meaningful input variables.
 	- Labeling data based on trading outcomes.
-	- Splitting data into training and validation sets.
-	- Balancing classes if necessary to address any imbalances.
+
 
 #### 3.2 Model Training
 
-- **Objective:** Train the CatBoost model to predict trading signals.
+- **Objective:** Train the CatBoost model to predict trading price direction.
 - **Tasks:**
-	- Initialize and configure the CatBoost classifier/regressor.
+	- Splitting data into training(2012-2016) and validation sets(2017-2019).
+	- Initialize and configure the CatBoost classifier.
 	- Train the model using the prepared dataset.
 	- Perform hyperparameter tuning to optimize performance.
-	- Validate the model's accuracy and reliability on unseen data.
+	- Validate the model's accuracy and reliability on unseen data(=validation).
 
 ### 4. Backtest and Optimization
 
 - **Objective:** Evaluate the trading strategy's performance using historical data and optimize it for better results.
 - **Tasks:**
+	- Decide which stocks are going to optimization out of the s&p stocks. we chose the best 20 profit stocks that their profit behaved similarly.
 	- Simulate trades based on model predictions to assess profitability.
 	- Calculate key performance metrics (e.g., ROI, Sharpe ratio).
 	- Identify and mitigate potential risks.
