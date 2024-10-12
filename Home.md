@@ -85,12 +85,20 @@ This project aims to create a robust algorithmic trading system that can identif
 ### 4. Backtest and Optimization
 
 - **Objective:** Evaluate the trading strategy's performance using historical data and optimize it for better results.
+
 - **Tasks:**
-	- Decide which stocks are going to optimization out of the s&p stocks. we chose the best 20 profit stocks that their profit behaved similarly.
-	- Simulate trades based on model predictions to assess profitability.
-	- Calculate key performance metrics (e.g., ROI, Sharpe ratio).
-	- Identify and mitigate potential risks.
-	- Optimize strategy parameters to enhance returns and reduce losses.
+    - Decide which stocks are going to be optimized out of the S&P stocks. We chose the best 20 profitable stocks that behaved similarly.
+    - Simulate trades based on model predictions to assess profitability.
+    - Calculate key performance metrics.
+  
+| Optimization ID | Total Return | Annualized Return | Annualized Sharpe | Sortino Ratio | Max Drawdown | Calmar Ratio |
+|-----------------|--------------|-------------------|-------------------|----------------|--------------|---------------|
+|                 |              |                   |                   |                |              |               |
+
+
+    - Identify and mitigate potential risks.
+    - Optimize strategy parameters to enhance returns and reduce losses.
+
 
 ## Installation
 
