@@ -47,6 +47,7 @@ Gap Down:
 Gap&Go Strategy is in place if the model signals to enter 'Short' position.
 ![image](https://github.com/user-attachments/assets/e4fe09aa-c7af-4af9-970b-af358ef35b5a)
 
+
 Close Gap Strategy is in place if the model signals to enter 'Long' position.
 ![image](https://github.com/user-attachments/assets/c4382cd5-a37f-4745-b431-deb8d5c5aec7)
 
