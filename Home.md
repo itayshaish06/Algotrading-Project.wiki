@@ -98,64 +98,82 @@ This project aims to create a robust algorithmic trading system that can identif
 
 ## Installation
 
-1. **Clone the Repository**
+1. **python and libraries installation**
+- Download the latest version of Python for Windows from python official website.
+- run the installer - !Make sure to check the option "Add Python to PATH" during the installation process!.
+- run the next commands:
+    ```bash
+    python -m pip install --upgrade pip
+    pip install pandas numpy catboost scikit-learn twilio matplotlib optuna joblib plotly psutil
+    ```
+
+2. **Clone the Repository**
 
     ```bash
     git clone https://github.com/yourusername/AlgoTrading.git
     cd AlgoTrading
     ```
 
-2. **Create a Virtual Environment**
-
-    ```bash
-    python3 -m venv venv
-    source venv/bin/activate  # On Windows: venv\Scripts\activate
-    ```
-
-3. **Install Dependencies**
-
-    ```bash
-    pip install -r requirements.txt
-    ```
+3. **Download Data from wrds crsp data**
+    Get access to wrds crsp.
+    open a jupiter note book.
+    use the .ipynb to download the data
+    zip it 
+    download id into '1- data\wrds 1day Data\original'.
 
 ## Usage
 
-1. **Data Preprocessing**
-
-   Navigate to the `data_preprocessing` directory and run the preprocessing script.
-
-    ```bash
-    cd data_preprocessing
-    python preprocess.py
-    ```
-
-2. **Statistical Analysis**
-
-   Navigate to the `stat_analysis` directory and execute the analysis script.
+1. **Run Part 1 - Data Fix and Sanity Check**
+    Get to main directory and run:
 
     ```bash
-    cd ../stat_analysis
-    python analyze.py
+    cd '1- data\wrds 1day Data'
+    python data_fix.py
+    cd ../..
     ```
 
-3. **Model Training**
-
-   Navigate to the `model_training` directory and run the training scripts.
+2. **Run Part 2 - Data Fix and Sanity Check**
 
     ```bash
-    cd ../model_training
-    python train_examples.py  # Example Manufacturing
-    python train_model.py     # Model Training
+    cd '2- statistic check'
+    python advanced_gap_analysis.py
+    python gap_info_analysis.py
+    cd ..
     ```
 
-4. **Backtesting and Optimization**
+3. **Run Part 3 - CatBoost**
 
-   Navigate to the `backtest` directory and execute the backtesting script.
+    Enter 'catboost_year_training.py' and define the boolean variables on lines 337-343.
 
+    Main reason - define if to run optimization or training.
+
+    When completed run:
     ```bash
-    cd ../backtest
-    python backtest.py
+    cd '3- catBoost\examples producing'
+    python catboost_gap_analysis.py
+    cd ..
+    python catboost_year_training.py
+    cd ..
     ```
+
+4. **Run Part 4 - Backtest and Optimization**
+    Enter 'input.xlsx' and define the parameters values.
+    The Default should be 
+
+parameter | start | end | step
+-- | -- | -- | --
+z_score_window | 14 | 14 | 1
+z_score_treshold | 0 | 0 | 1
+atr_window | 14 | 14 | 1
+gap&go_sl_tp_ratio | 1.4 | 1.4 | 1
+close_gap_sl_tp_ratio | 2.4 | 2.4 | 1
+
+
+
+</body>
+
+</html>
+
 
 ## Dependencies
 
