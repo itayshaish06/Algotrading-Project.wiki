@@ -179,7 +179,7 @@ close_gap_sl_tp_ratio | 1.0 | 1.0 | 1.0
 
     3. Enter 'main.py' and make sure that 'IN_SAMPLE' variable in line 15 is **True**.
     4. Run:    
-```bash
+    ```bash
     cd "4- optimization"
     python main.py
     ```
