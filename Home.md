@@ -14,9 +14,6 @@ A Python-based algorithmic trading project leveraging **pandas** for data manipu
 	- [4. Backtest and Optimization](#4-backtest-and-optimization)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Dependencies](#dependencies)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## General Definition
 Trading gap percentage - the change in price between previous day 'close' price and today's 'open' price.
