@@ -95,7 +95,7 @@ This project aims to create a robust algorithmic trading system that can identif
 
 ## Installation
 
-1. **python and libraries installation**
+### 1. **python and libraries installation**
 - Download the latest version of Python for Windows from python official website.
 - run the installer - !Make sure to check the option "Add Python to PATH" during the installation process!.
 - run the next commands:
@@ -104,14 +104,14 @@ This project aims to create a robust algorithmic trading system that can identif
     pip install pandas numpy catboost scikit-learn twilio matplotlib optuna joblib plotly psutil
     ```
 
-2. **Clone the Repository**
+### 2. **Clone the Repository**
 
     ```bash
     git clone https://github.com/yourusername/AlgoTrading.git
     cd AlgoTrading
     ```
 
-3. **Download Data from wrds crsp data**
+### 3. **Download Data from wrds crsp data**
     Get access to wrds crsp.
     open a jupiter note book.
     use the .ipynb to download the data
@@ -120,7 +120,7 @@ This project aims to create a robust algorithmic trading system that can identif
 
 ## Usage
 
-1. **Run Part 1 - Data Fix and Sanity Check**
+### 1. **Run Part 1 - Data Fix and Sanity Check**
     Get to main directory and run:
 
     ```bash
@@ -129,7 +129,7 @@ This project aims to create a robust algorithmic trading system that can identif
     cd ../..
     ```
 
-2. **Run Part 2 - Data Fix and Sanity Check**
+### 2. **Run Part 2 - Data Fix and Sanity Check**
 
     ```bash
     cd '2- statistic check'
@@ -138,7 +138,7 @@ This project aims to create a robust algorithmic trading system that can identif
     cd ..
     ```
 
-3. **Run Part 3 - CatBoost**
+### 3. **Run Part 3 - CatBoost**
 
     Enter 'catboost_year_training.py' and define the boolean variables on lines 337-343.
 
@@ -156,10 +156,10 @@ This project aims to create a robust algorithmic trading system that can identif
     cd ..
     ```
 
-4. **Run Part 4 - Backtest and Optimization**
+### 4. **Run Part 4 - Backtest and Optimization**
 in our project - the in-sample period was 2012-2019 and the out-sample period was 2020-2023.
 
-- IN-SAMPLE:
+## - IN-SAMPLE:
 
 - First Optimization:
     1. Enter the symbols you want to optimize inside 'backtest_stocks.xlsx'
@@ -198,7 +198,7 @@ close_gap_sl_tp_ratio | 1.0 | 1.0 | 1.0
 
     from the tables - decide how to specify the parameters values.
 
-- Out-SAMPLE:
+## - Out-SAMPLE:
 After the In-Sample Optimization resulting a set of parameters that suits you its time to check the results on a different period of time.
 Pay attention that in Out-Sample Opt there is *no parameter tuning* - this will lead to *over-fitting*.
 
